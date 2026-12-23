@@ -1,0 +1,4 @@
+# Custom local Snort rules
+# Alert on any UDP traffic reaching the monitored network.
+# Deliberately broad for a lab demo; scope tightly in production.
+alert udp any any -> $HOME_NET any (msg:"UDP detected"; sid:1000001; rev:1;)

@@ -1,0 +1,7 @@
+# Never commit capture files or wordlists
+*.cap
+*.pcap
+*.pcapng
+rockyou.txt
+*.log
+.DS_Store
