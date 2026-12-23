@@ -9,6 +9,7 @@ All work was done in an **isolated, instructor-provided lab network** (the CCIA 
 | Lab | Focus | Tools |
 |---|---|---|
 | [EternalBlue on Windows Server 2008 R2](eternalblue/) | Exploitation of a known SMB vulnerability (MS17-010) | Nmap, Metasploit |
+| [pfSense firewall rules](pfsense/) | Block ICMP, allow FTP, and verify each rule from the attacker side | pfSense, Nmap (ACK scan) |
 | [Snort → Splunk detection pipeline](snort-splunk/) | Intrusion detection and log forwarding | Snort, Splunk Universal Forwarder |
 | [WEP vs. WPA2 analysis](wifi-cracking/) | Wireless key recovery and traffic decryption | Aircrack-ng, Wireshark |
 | [Network forensics with Wireshark](wireshark-forensics/) | Reading hostile traffic from packet captures | Wireshark, hping3 |
@@ -17,7 +18,7 @@ All work was done in an **isolated, instructor-provided lab network** (the CCIA 
 
 - I can move through the full loop on a target: reconnaissance, identifying a weakness, exploiting it, and confirming access.
 - I troubleshoot when something fails rather than stopping at the first error — two of these labs only worked after I found and corrected a bad configuration.
-- I work both sides: using Snort and Wireshark to *detect and investigate* the same kinds of activity the other labs *perform*.
+- I work both sides: building and verifying defenses (pfSense rules, Snort/Splunk) as well as using the same tools offensively.
 
 ## Why these tools and targets are old
 
